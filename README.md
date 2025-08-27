@@ -1,4 +1,4 @@
-# An-lisis-de-ventas-y-xito-de-videojuegos-Ice-Store
+# Anlisis-de-ventas-y-exito-de-videojuegos-Ice-Store
 ## Descripción del Proyecto
 
 Este proyecto simula el rol de analista de datos en la tienda online Ice, que vende videojuegos a nivel global.
